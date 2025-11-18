@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tavoitesyke</string>
+    <string name="age">Ikä</string>
+    <string name="your_heart_rate_limits_are">Tavoitesykealueesi on %1$s - %2$s</string>
+</resources>
